@@ -8,49 +8,49 @@ The screenshots below show the application running locally, including its main w
 
 ### Login and dashboard
 
-![StayEase login screen](screenshots/login-screen.webp)
+![StayEase login screen](screenshots/login-screen.jpg)
 
-![StayEase dashboard overview](screenshots/dashboard-overview.webp)
+![StayEase dashboard overview](screenshots/dashboard-overview.jpg)
 
 ### Room management
 
 Manage room numbers, categories, floors, nightly rates and operational status.
 
-![Room inventory](screenshots/rooms-inventory.webp)
+![Room inventory](screenshots/rooms-inventory.jpg)
 
-![Add room form](screenshots/rooms-add-room.webp)
+![Add room form](screenshots/rooms-add-room.jpg)
 
 ### Guest management
 
 Register guests and maintain their contact details.
 
-![Guest directory](screenshots/guests-directory.webp)
+![Guest directory](screenshots/guests-directory.jpg)
 
-![Guest registration form](screenshots/guests-registration.webp)
+![Guest registration form](screenshots/guests-registration.jpg)
 
 ### Reservations
 
 Create reservations by selecting a guest, room and check-in/check-out dates. The application checks for overlapping bookings.
 
-![Reservation creation form](screenshots/reservation-creation.webp)
+![Reservation creation form](screenshots/reservation-creation.jpg)
 
 ### Billing and invoices
 
 Record payments and review invoice summaries, including the room subtotal and sample tax.
 
-![Billing and invoice screen](screenshots/billing-invoice.webp)
+![Billing and invoice screen](screenshots/billing-invoice.jpg)
 
 ### Staff management
 
 Create staff accounts and assign roles, departments and designations.
 
-![Staff management screen](screenshots/staff-management.webp)
+![Staff management screen](screenshots/staff-management.jpg)
 
 ### Reports
 
 Review booking counts, completed stays and monthly revenue summaries.
 
-![Reports dashboard](screenshots/reports-dashboard.webp)
+![Reports dashboard](screenshots/reports-dashboard.jpg)
 
 ## Modules included
 
